@@ -25,7 +25,7 @@ and turning ideas into practical, well-structured solutions.
 ## 🧰 Technologies
 
 **Frontend**
-  
+
 ![React](https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
@@ -47,29 +47,6 @@ and turning ideas into practical, well-structured solutions.
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
-
-## 🚀 Featured Projects
-
-### [ArtisHub — Smart Artisan Marketplace](https://github.com/myassin75/ArtisHub-PFE)
-A Progressive Web Application that connects customers with local artisans in Morocco.
-- React, TypeScript, Vite, and Tailwind CSS
-- Node.js, Express, PostgreSQL, and Prisma
-- Geolocation, real-time messaging, and optional AI-assisted search
-
-### [TaskFlow — Collaborative Project Management](https://github.com/myassin75/TaskFlow)
-A self-hosted workspace for teams to organize projects, tasks, and collaboration.
-- JavaScript, Node.js, and Express
-- MongoDB, Mongoose, and Socket.IO
-- Docker and Docker Compose
-
-## 📊 GitHub Overview
-
-<div align="center">
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=myassin75&show_icons=true&hide_border=true&theme=transparent)
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=myassin75&layout=compact&hide_border=true&theme=transparent)
-
-</div>
 
 ---
 
